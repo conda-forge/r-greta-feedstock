@@ -4,7 +4,7 @@
 
 package:
   name: r-greta
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: bea5d2af70172f10107ba877dd86d56793d5fc7665497cd00ac97d2da70e15c1
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
