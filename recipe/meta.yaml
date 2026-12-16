@@ -1,4 +1,4 @@
-{% set version = "0.5.0.9000" %}
+{% set version = "0.6.0" %}
 
 {% set posix = 'm2-' if win else '' %}
 
@@ -8,8 +8,9 @@ package:
 
 source:
   url:
-    - https://greta-dev.r-universe.dev/src/contrib/greta_{{ version }}.tar.gz
-  sha256: bea5d2af70172f10107ba877dd86d56793d5fc7665497cd00ac97d2da70e15c1
+    - {{ cran_mirror }}/src/contrib/greta_{{ version }}.tar.gz
+    - {{ cran_mirror }}/src/contrib/Archive/greta/greta_{{ version }}.tar.gz
+  sha256: ae9152f6b8dd896b400f86aa6d3192bea07d01b51dbe347aad5e01311b536f5b
 
 build:
   number: 0
@@ -30,6 +31,7 @@ requirements:
     - r-coda
     - r-future >=1.22.1
     - r-glue >=1.5.1
+    - r-lifecycle
     - r-parallelly >=1.29.0
     - r-progress >=1.2.0
     - r-r6
@@ -47,6 +49,7 @@ requirements:
     - r-coda
     - r-future >=1.22.1
     - r-glue >=1.5.1
+    - r-lifecycle
     - r-parallelly >=1.29.0
     - r-progress >=1.2.0
     - r-r6
