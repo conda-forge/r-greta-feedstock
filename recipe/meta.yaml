@@ -8,7 +8,8 @@ package:
 
 source:
   url:
-    - https://greta-dev.r-universe.dev/src/contrib/greta_{{ version }}.tar.gz
+    - {{ cran_mirror }}/src/contrib/greta_{{ version }}.tar.gz
+    - {{ cran_mirror }}/src/contrib/Archive/greta/greta_{{ version }}.tar.gz
   sha256: bea5d2af70172f10107ba877dd86d56793d5fc7665497cd00ac97d2da70e15c1
 
 build:
